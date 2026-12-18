@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubham Chauhan</h1>
-<h3 align="center">Machine Learning enthusiast from India</h3>
+<h3 align="center">AI enthusiast from India</h3>
 
 - 📫 How to reach me **22je0934@iitism.ac.in**
 - Website: https://shubhamchauhan22222.github.io/
